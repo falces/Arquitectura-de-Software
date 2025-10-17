@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "c4c1c68532f86030",
+        "id": "1e57bde7ce953ffa",
         "type": "tabs",
         "children": [
           {
-            "id": "be04c7d54a1f603e",
+            "id": "32cc99eb517507a1",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "7. Gobierno y Evolución de la Arquitectura.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "7. Gobierno y Evolución de la Arquitectura"
+              "title": "New tab"
             }
           }
         ]
@@ -171,14 +167,15 @@
   },
   "active": "fb04ca2f064fea9e",
   "lastOpenFiles": [
+    "0. Contenidos.md",
+    "4. Estilos y patrones de arquitectura.md",
+    "[4. Estilos y patrones de arquitectura.md",
+    "3. Requisitos no funcionales.md",
+    "7. Gobierno y Evolución de la Arquitectura.md",
     "6. Diseño y modelado de software.md",
     "1. Fundamentos y principios del diseño de software.md",
-    "3. Requisitos no funcionales.md",
     "5. Comunicación y documentación.md",
-    "0. Contenidos.md",
     "README.md",
-    "7. Gobierno y Evolución de la Arquitectura.md",
-    "4. Estilos y patrones de arquitectura.md",
     "desktop.ini"
   ]
 }

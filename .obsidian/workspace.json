@@ -4,123 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "911c5ab35b992d6d",
+        "id": "c4c1c68532f86030",
         "type": "tabs",
         "children": [
           {
-            "id": "df3324e1e4f2949a",
+            "id": "be04c7d54a1f603e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0. Contenidos.md",
+                "file": "7. Gobierno y Evolución de la Arquitectura.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "0. Contenidos"
-            }
-          },
-          {
-            "id": "34a97f9028daf18b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "0. Contenidos.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "0. Contenidos"
-            }
-          },
-          {
-            "id": "79faf39a30364a7d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "0. Contenidos.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "0. Contenidos"
-            }
-          },
-          {
-            "id": "f27a2705e12e14fd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "README.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "README"
-            }
-          },
-          {
-            "id": "e3f5b6b33f5bd00a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "6. Diseño y modelado de software.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "6. Diseño y modelado de software"
-            }
-          },
-          {
-            "id": "5b45c3d672db6362",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1. Fundamentos y principios del diseño de software.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1. Fundamentos y principios del diseño de software"
-            }
-          },
-          {
-            "id": "5c069d4351b759fb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "3. Requisitos no funcionales.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "3. Requisitos no funcionales"
-            }
-          },
-          {
-            "id": "382438c6bebde16c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "3. Requisitos no funcionales.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "3. Requisitos no funcionales"
+              "title": "7. Gobierno y Evolución de la Arquitectura"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -259,6 +160,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -267,16 +169,16 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "f27a2705e12e14fd",
+  "active": "fb04ca2f064fea9e",
   "lastOpenFiles": [
+    "6. Diseño y modelado de software.md",
+    "1. Fundamentos y principios del diseño de software.md",
+    "3. Requisitos no funcionales.md",
+    "5. Comunicación y documentación.md",
     "0. Contenidos.md",
     "README.md",
     "7. Gobierno y Evolución de la Arquitectura.md",
-    "6. Diseño y modelado de software.md",
-    "5. Comunicación y documentación.md",
     "4. Estilos y patrones de arquitectura.md",
-    "1. Fundamentos y principios del diseño de software.md",
-    "3. Requisitos no funcionales.md",
     "desktop.ini"
   ]
 }
